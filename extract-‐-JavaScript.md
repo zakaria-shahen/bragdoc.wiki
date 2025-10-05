@@ -1,9 +1,7 @@
 ```js
 let nodes = document.querySelectorAll(".timeline-item")
 
-
 const data = []
-
 
 nodes.forEach(it => {
     if (it.querySelector(".font-bold a") != null) {
@@ -13,8 +11,8 @@ nodes.forEach(it => {
             "public": it.querySelector("span.text-red-500") == null,
             "templateContent": it.querySelector(".trix-content") 
         }        
-        if (entry.content != null){
-             entry.templateContent = entry.content.innerHTML.trim()
+        if (entry.templateContent != null){
+             entry.templateContent = entry.templateContent.innerHTML.trim()
         }
         data.push(entry)
     }

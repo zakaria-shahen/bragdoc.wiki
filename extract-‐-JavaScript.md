@@ -10,11 +10,11 @@ nodes.forEach(it => {
         const entry = {
             "name": it.querySelector(".font-bold a").textContent.trim(),
             "date": it.querySelector(".underline").textContent,
-            "publich": it.querySelector("span.text-red-500") == null,
+            "public": it.querySelector("span.text-red-500") == null,
             "templateContent": it.querySelector(".trix-content") 
         }        
         if (entry.content != null){
-             entry.content = entry.content.innerHTML.trim()
+             entry.templateContent = entry.content.innerHTML.trim()
         }
         data.push(entry)
     }
